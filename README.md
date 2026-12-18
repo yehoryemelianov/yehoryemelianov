@@ -11,4 +11,4 @@ against baseline YOLOv5 (30–34 FPS on Jetson vs 5–7 FPS on Pi 5 at 640×360)
 
 **Open to:** internships and junior roles in computer vision, edge AI and embedded Linux.
 
-📫 work.yehoryemelianov@gmail.com · [LinkedIn](ССЫЛКА_НА_LINKEDIN)
+📫 work.yehoryemelianov@gmail.com · [LinkedIn](https://www.linkedin.com/in/yehoryemelianov/)
