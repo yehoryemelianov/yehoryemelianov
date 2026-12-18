@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Yehor 👋
 
-<!--
-**yehoryemelianov/yehoryemelianov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Electronics & Telecommunications student at Poznań University of Technology,
+working on **edge AI and computer vision**: deploying and benchmarking object-detection
+models on NVIDIA Jetson Orin Nano and Raspberry Pi 5.
 
-Here are some ideas to get you started:
+**Now:** engineering thesis on edge human detection. Comparing TensorRT FP16/INT8 and NCNN
+against baseline YOLOv5 (30–34 FPS on Jetson vs 5–7 FPS on Pi 5 at 640×360).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** Python · PyTorch · YOLOv5 · OpenCV · TensorRT · Linux · C++ · Verilog
+
+**Open to:** internships and junior roles in computer vision, edge AI and embedded Linux.
+
+📫 work.yehoryemelianov@gmail.com · [LinkedIn](ССЫЛКА_НА_LINKEDIN)
